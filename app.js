@@ -49,22 +49,22 @@ const sampleStages = [
   {
     id: "cminor", name: "Cminor", assurance: "verified-transformation",
     evidence: "Rocq simulation theorem",
-    content: `\"add\"(x, y) : int -> int -> int\n{\n  var z;\n  z = x + y;\n  return z;\n}\n\n\"main\"() : int\n{\n  var z, $60;\n  $60 = \"add\"(3, 4) : int -> int -> int;\n  z = $60;\n  return z;\n  return 0;\n}`,
+    content: `\"add\"(x, y) : int -> int -> int\n{\n  var z;\n  z = x + y;\n  return z;\n}\n\n\"main\"() : int\n{\n  var z, $60;\n  $60 = \"add\"(3, 4) : int -> int -> int;\n  z = $60;\n  return z;\n}`,
   },
   {
     id: "csharpminor", name: "Csharpminor", assurance: "translation-validation",
     evidence: "proved Cminorgen validator",
-    content: `\"add\"(x, y) : int -> int -> int {\n  temp z;\n  skip;\n  z = (x + y);\n  skip;\n  return z;\n}\n\n\"main\"() : int {\n  temp z, $60;\n  skip;\n  $60 = &add(3, 4) : int -> int -> int;\n  z = $60;\n  skip;\n  return z;\n  skip;\n  return 0;\n}`,
+    content: `\"add\"(x, y) : int -> int -> int {\n  temp z;\n  skip;\n  z = (x + y);\n  skip;\n  return z;\n}\n\n\"main\"() : int {\n  temp z, $60;\n  skip;\n  $60 = &add(3, 4) : int -> int -> int;\n  z = $60;\n  skip;\n  return z;\n}`,
   },
   {
     id: "clight", name: "Clight", assurance: "translation-validation",
     evidence: "proved Cshmgen validator · redundant prototypes omitted",
-    content: `int add(int x, int y)\n{\n  register int $z;\n  $z = $x + $y;\n  return $z;\n}\n\nint main(void)\n{\n  register int $z;\n  register int $60;\n  $60 = &add(3, 4);\n  $z = $60;\n  return $z;\n  return 0;\n}`,
+    content: `int add(int x, int y)\n{\n  register int $z;\n  $z = $x + $y;\n  return $z;\n}\n\nint main(void)\n{\n  register int $z;\n  register int $60;\n  $60 = &add(3, 4);\n  $z = $60;\n  return $z;\n}`,
   },
   {
     id: "readable-c", name: "Readable C", assurance: "translation-validation",
     evidence: "proved SimplExpr validator · redundant prototypes omitted",
-    content: `int add(int x, int y)\n{\n  int z;\n  z = x + y;\n  return z;\n}\n\nint main(void)\n{\n  int z;\n  z = add(3, 4);\n  return z;\n  return 0;\n}`,
+    content: `int add(int x, int y)\n{\n  int z;\n  z = x + y;\n  return z;\n}\n\nint main(void)\n{\n  int z;\n  z = add(3, 4);\n  return z;\n}`,
   },
 ];
 
