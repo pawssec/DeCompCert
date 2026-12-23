@@ -35,7 +35,7 @@ published until the project owners choose to do so.
 Only the contents of this directory are uploaded as the Pages artifact.  The
 repository source and decompiler are not included in the deployed website.
 
-For the dedicated `pawssec/decompcert_website` repository, copy the contents of
+For the dedicated `pawssec/DeCompCert` repository, copy the contents of
 this directory to the repository root and change the artifact path in the
 workflow from `website` to `.`.  The resulting project Pages URL is
-`https://pawssec.github.io/decompcert_website/`.
+`https://pawssec.github.io/DeCompCert/`.
